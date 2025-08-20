@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual envs
+.venv/
+venv/
+ENV/
+
+# Data & models
+data/
+checkpoints/
+
+# OS junk
+.DS_Store
+Thumbs.db
